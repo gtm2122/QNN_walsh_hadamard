@@ -1,0 +1,2 @@
+m,masks,gates,cx,depth,bandwidth,all_target_frequencies,missing_frequency_floor,discarded_energy,train_mse,test_mse,population_mse
+2,1 4,4,0,2,10,True,0.0,3.5,5.143238034861737e-12,7.965200680197146e-12,8.125528917248557e-12

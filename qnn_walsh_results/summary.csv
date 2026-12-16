@@ -1,0 +1,7 @@
+name,family,variant,original_terms,kept_terms,n_trainable_parameters,train_loss,train_accuracy,test_accuracy,iterations,optimizer_success,feature_depth,feature_gates,feature_cx,full_depth,full_gates,full_cx,encoder_error_2norm,encoder_error_bound
+mixed_original,mixed,original,3,3,15,0.0029003684317508737,1.0,1.0,78,True,15,28,2,27,57,6,0.0,0.0
+mixed_compressed,mixed,compressed,3,2,15,0.003001344528449594,1.0,1.0,54,True,15,23,2,27,55,6,0.49819099837221503,0.7200000000000001
+diagonal_original,diagonal,original,4,4,15,0.4664208440034658,1.0,0.0,22,True,28,41,16,44,81,20,0.0,0.0
+diagonal_compressed,diagonal,compressed,4,2,15,0.5339671188363545,0.6666666666666666,0.0,21,True,21,33,12,37,73,16,1.147093015193718,1.74
+z_only_original,z_only,original,3,3,15,0.46747596283279685,1.0,0.0,20,True,5,15,0,22,49,4,0.0,0.0
+z_only_compressed,z_only,compressed,3,2,15,0.49209602115772166,1.0,1.0,18,True,5,10,0,22,47,4,0.5376676129243071,0.78

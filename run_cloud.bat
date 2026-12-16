@@ -1,0 +1,1 @@
+python walsh_spectral_experiment.py --out my_results --reuse --qbraid-device qbraid:qbraid:sim:qir-sv --hardware-keep 7,5 --hardware-grid 40 --shots 1024 --confirm-cloud

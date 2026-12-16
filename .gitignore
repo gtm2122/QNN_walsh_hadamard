@@ -1,0 +1,12 @@
+qbraid_test.py
+test_qbraid_connection.py
+qbraid.py
+.env
+.env.*
+.qbraid/
+*.key
+__pycache__/
+*.pyc
+0.11
+0.11'
+=0.11

@@ -1,0 +1,18 @@
+{
+  "out": "my_results",
+  "case": "baseline",
+  "seed": 42,
+  "restarts": 3,
+  "maxiter": 160,
+  "train_size": 96,
+  "test_size": 512,
+  "qiskit": true,
+  "qbraid_device": null,
+  "hardware_keep": "7,5",
+  "hardware_grid": 64,
+  "shots": 1024,
+  "chunk_size": 16,
+  "batch": false,
+  "confirm_cloud": false,
+  "reuse": false
+}
